@@ -1,0 +1,13 @@
+# Leetcode
+LeetCode DSA Solutions
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/Rashika-06/Leetcode/tree/main/0001-two-sum/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/Rashika-06/Leetcode/tree/main/0001-two-sum/) | Easy |
