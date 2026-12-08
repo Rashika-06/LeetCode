@@ -17,6 +17,7 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Rashika-06/Leetcode/tree/main/0001-two-sum/) | Easy |
+| [0013-roman-to-integer](https://github.com/Rashika-06/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0037-sudoku-solver](https://github.com/Rashika-06/LeetCode/tree/main/0037-sudoku-solver/) | Hard |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -47,6 +48,7 @@ LeetCode DSA Solutions
 | [0002-add-two-numbers](https://github.com/Rashika-06/LeetCode/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/Rashika-06/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Rashika-06/LeetCode/tree/main/0009-palindrome-number/) | Easy |
+| [0013-roman-to-integer](https://github.com/Rashika-06/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -54,6 +56,7 @@ LeetCode DSA Solutions
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/Rashika-06/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0344-reverse-string](https://github.com/Rashika-06/LeetCode/tree/main/0344-reverse-string/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
