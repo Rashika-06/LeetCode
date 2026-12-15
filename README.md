@@ -54,6 +54,7 @@ LeetCode DSA Solutions
 | [0007-reverse-integer](https://github.com/Rashika-06/LeetCode/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/Rashika-06/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/Rashika-06/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
+| [3360-stone-removal-game](https://github.com/Rashika-06/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,6 +120,10 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Rashika-06/LeetCode/tree/main/0100-same-tree/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3360-stone-removal-game](https://github.com/Rashika-06/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 <!---LeetCode Topics End-->lutions
 
 <!---LeetCode Topics Start-->
