@@ -114,18 +114,22 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Rashika-06/LeetCode/tree/main/0100-same-tree/) | Easy |
+| [0112-path-sum](https://github.com/Rashika-06/LeetCode/tree/main/0112-path-sum/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Rashika-06/LeetCode/tree/main/0100-same-tree/) | Easy |
+| [0112-path-sum](https://github.com/Rashika-06/LeetCode/tree/main/0112-path-sum/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Rashika-06/LeetCode/tree/main/0100-same-tree/) | Easy |
+| [0112-path-sum](https://github.com/Rashika-06/LeetCode/tree/main/0112-path-sum/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/Rashika-06/LeetCode/tree/main/0100-same-tree/) | Easy |
+| [0112-path-sum](https://github.com/Rashika-06/LeetCode/tree/main/0112-path-sum/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
