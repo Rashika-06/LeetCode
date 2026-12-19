@@ -14,6 +14,7 @@ LeetCode DSA Solutions
 | [0035-search-insert-position](https://github.com/Rashika-06/LeetCode/tree/main/0035-search-insert-position/) | Easy |
 | [0037-sudoku-solver](https://github.com/Rashika-06/LeetCode/tree/main/0037-sudoku-solver/) | Hard |
 | [0088-merge-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/Rashika-06/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rashika-06/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Hash Table
@@ -134,6 +135,10 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3360-stone-removal-game](https://github.com/Rashika-06/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0136-single-number](https://github.com/Rashika-06/LeetCode/tree/main/0136-single-number/) | Easy |
 <!---LeetCode Topics End-->lutions
 
 <!---LeetCode Topics Start-->
