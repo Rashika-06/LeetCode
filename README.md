@@ -13,6 +13,7 @@ LeetCode DSA Solutions
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0035-search-insert-position](https://github.com/Rashika-06/LeetCode/tree/main/0035-search-insert-position/) | Easy |
 | [0037-sudoku-solver](https://github.com/Rashika-06/LeetCode/tree/main/0037-sudoku-solver/) | Hard |
+| [0066-plus-one](https://github.com/Rashika-06/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/Rashika-06/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rashika-06/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -64,6 +65,7 @@ LeetCode DSA Solutions
 | [0009-palindrome-number](https://github.com/Rashika-06/LeetCode/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/Rashika-06/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Rashika-06/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
+| [0066-plus-one](https://github.com/Rashika-06/LeetCode/tree/main/0066-plus-one/) | Easy |
 | [3360-stone-removal-game](https://github.com/Rashika-06/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
