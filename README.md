@@ -42,6 +42,7 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/Rashika-06/LeetCode/tree/main/0035-search-insert-position/) | Easy |
+| [0069-sqrtx](https://github.com/Rashika-06/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rashika-06/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -66,6 +67,7 @@ LeetCode DSA Solutions
 | [0012-integer-to-roman](https://github.com/Rashika-06/LeetCode/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Rashika-06/LeetCode/tree/main/0013-roman-to-integer/) | Easy |
 | [0066-plus-one](https://github.com/Rashika-06/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0069-sqrtx](https://github.com/Rashika-06/LeetCode/tree/main/0069-sqrtx/) | Easy |
 | [3360-stone-removal-game](https://github.com/Rashika-06/LeetCode/tree/main/3360-stone-removal-game/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -149,6 +151,10 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Rashika-06/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
+## Newton's Method
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0069-sqrtx](https://github.com/Rashika-06/LeetCode/tree/main/0069-sqrtx/) | Easy |
 <!---LeetCode Topics End-->lutions
 
 <!---LeetCode Topics Start-->
