@@ -38,6 +38,7 @@ LeetCode DSA Solutions
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rashika-06/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0344-reverse-string](https://github.com/Rashika-06/LeetCode/tree/main/0344-reverse-string/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/Rashika-06/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -84,6 +85,7 @@ LeetCode DSA Solutions
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rashika-06/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/Rashika-06/LeetCode/tree/main/0058-length-of-last-word/) | Easy |
 | [0344-reverse-string](https://github.com/Rashika-06/LeetCode/tree/main/0344-reverse-string/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/Rashika-06/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -175,6 +177,7 @@ LeetCode DSA Solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Rashika-06/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [2000-reverse-prefix-of-word](https://github.com/Rashika-06/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 <!---LeetCode Topics End-->lutions
 
 <!---LeetCode Topics Start-->
