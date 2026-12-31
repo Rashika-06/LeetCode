@@ -14,6 +14,7 @@ LeetCode DSA Solutions
 | [0035-search-insert-position](https://github.com/Rashika-06/LeetCode/tree/main/0035-search-insert-position/) | Easy |
 | [0037-sudoku-solver](https://github.com/Rashika-06/LeetCode/tree/main/0037-sudoku-solver/) | Hard |
 | [0066-plus-one](https://github.com/Rashika-06/LeetCode/tree/main/0066-plus-one/) | Easy |
+| [0075-sort-colors](https://github.com/Rashika-06/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/Rashika-06/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rashika-06/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -33,6 +34,7 @@ LeetCode DSA Solutions
 | [0016-3sum-closest](https://github.com/Rashika-06/LeetCode/tree/main/0016-3sum-closest/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rashika-06/LeetCode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0075-sort-colors](https://github.com/Rashika-06/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Rashika-06/LeetCode/tree/main/0141-linked-list-cycle/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rashika-06/LeetCode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -50,6 +52,7 @@ LeetCode DSA Solutions
 | ------- | ------- |
 | [0015-3sum](https://github.com/Rashika-06/LeetCode/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Rashika-06/LeetCode/tree/main/0016-3sum-closest/) | Medium |
+| [0075-sort-colors](https://github.com/Rashika-06/LeetCode/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/Rashika-06/LeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 ## Linked List
@@ -184,6 +187,14 @@ LeetCode DSA Solutions
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Rashika-06/LeetCode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Rashika-06/LeetCode/tree/main/2000-reverse-prefix-of-word/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Rashika-06/LeetCode/tree/main/0075-sort-colors/) | Medium |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0075-sort-colors](https://github.com/Rashika-06/LeetCode/tree/main/0075-sort-colors/) | Medium |
 <!---LeetCode Topics End-->lutions
 
 <!---LeetCode Topics Start-->
